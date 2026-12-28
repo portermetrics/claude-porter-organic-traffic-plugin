@@ -1,0 +1,28 @@
+{
+  "name": "porter-organic-traffic",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-organic-traffic",
+      "displayName": "Organic Traffic by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Find pages losing organic traffic by comparing Google Search Console clicks with Google Analytics 4 sessions and key events. Rank affected landing pages and identify likely causes for investigation.",
+      "category": "marketing",
+      "tags": [
+        "seo",
+        "organic-search",
+        "organic-traffic",
+        "google-search-console",
+        "search-console",
+        "ga4"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-organic-traffic-plugin"
+    }
+  ]
+}

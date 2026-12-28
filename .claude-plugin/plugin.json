@@ -1,0 +1,34 @@
+{
+  "name": "porter-organic-traffic",
+  "displayName": "Organic Traffic by Porter Metrics",
+  "version": "0.1.0",
+  "license": "LicenseRef-Proprietary",
+  "description": "Find pages losing organic traffic by comparing Google Search Console clicks with Google Analytics 4 sessions and key events. Rank affected landing pages and identify likely causes for investigation.",
+  "author": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com",
+    "email": "support@portermetrics.com"
+  },
+  "homepage": "https://mcp.portermetrics.com/install",
+  "repository": "https://github.com/portermetrics/claude-porter-organic-traffic-plugin",
+  "keywords": [
+    "seo",
+    "organic-search",
+    "organic-traffic",
+    "google-search-console",
+    "search-console",
+    "ga4",
+    "google-analytics",
+    "landing-pages",
+    "search-analytics",
+    "clicks",
+    "ctr",
+    "google-business-profile",
+    "local-seo"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
+}
