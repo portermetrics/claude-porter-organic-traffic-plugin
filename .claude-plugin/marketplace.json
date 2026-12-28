@@ -22,7 +22,8 @@
         "ga4"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-organic-traffic-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-organic-traffic-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
