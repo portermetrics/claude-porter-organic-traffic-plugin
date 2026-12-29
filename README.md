@@ -16,6 +16,7 @@ Join what Google shows with what visitors do. Claude puts Search Console and Ana
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `find-drop` and `page-opportunities`.
 - **Skills:** google search console reporting, google search console audit, google search console page check, google analytics 4 reporting, google analytics 4 audit, google analytics 4 property setup and organic traffic analysis, and Porter setup with blends, exports and reports.
+- **From Porter's skill gallery:** `page-performance-analyzer`, `seo-internal-links`, `seo-page-prioritization`, `serp-analysis`, `google-serp-scraper`, `seo-brief-writer`, `seo-topic-research`, `seo-copywriting`, `seo-external-links`, `website-scraper`, `website-seo-analyzer`, `ga4-ecommerce-dashboard`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
@@ -36,7 +37,7 @@ Claude asks before publishing, spending or deleting. You can keep approval on fo
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin runs no code on your computer and has no hooks. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
 
