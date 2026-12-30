@@ -10,7 +10,7 @@
       "name": "porter-organic-traffic",
       "displayName": "Organic Traffic by Porter Metrics",
       "source": "./",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "description": "Find pages losing organic traffic by comparing Google Search Console clicks with Google Analytics 4 sessions and key events. Rank affected landing pages and identify likely causes for investigation.",
       "category": "marketing",
       "tags": [
